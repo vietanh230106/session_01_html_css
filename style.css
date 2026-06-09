@@ -1,0 +1,55 @@
+body{
+    background:#f5f5f5;
+}
+
+.task-container{
+    border:1px solid #5b7cff;
+    background:#f7f7fb;
+}
+
+.btn-purple{
+    background:#6c3cf0;
+    color:white;
+    border:none;
+    padding:10px 25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(108,60,240,.3);
+}
+
+.btn-purple:hover{
+    background:#5a2ce0;
+    color:white;
+}
+
+.task-card{
+    background:white;
+    border-radius:20px;
+
+    padding:18px 25px;
+
+    margin-bottom:15px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.05);
+}
+
+.add-task{
+    border:1px solid #5b7cff;
+    background:white;
+}
+
+input[type="radio"]{
+    width:20px;
+    height:20px;
+}
+
+.bi-pencil-square{
+    cursor:pointer;
+}
+
+.bi-trash{
+    cursor:pointer;
+}
