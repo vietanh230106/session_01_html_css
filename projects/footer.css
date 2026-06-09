@@ -1,0 +1,29 @@
+.footer {
+    background: var(--dark-color);
+
+    color: white;
+
+    padding: 40px 0;
+
+    text-align: center;
+}
+
+.social-links {
+    margin-top: 15px;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+}
+
+.social-links a {
+    color: white;
+
+    transition: var(--transition);
+}
+
+.social-links a:hover {
+    color: var(--primary-color);
+}

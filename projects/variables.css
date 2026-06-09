@@ -1,0 +1,10 @@
+:root {
+    --primary-color: #4f46e5;
+    --dark-color: #111827;
+    --light-color: #f9fafb;
+    --gray-color: #6b7280;
+
+    --max-width: 1200px;
+
+    --transition: 0.3s ease;
+}
